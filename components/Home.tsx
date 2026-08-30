@@ -83,14 +83,14 @@ export function Home() {
           <Image
             width={500}
             height={500}
-            src="/firsticon.png"
+            src="/firsticonn.png"
             alt=""
             className="w-[90vw] left-1/2 -translate-x-1/2   h-[80vh] object-contain absolute  "
           />
           <Image
             width={500}
             height={500}
-            src="/first2icon.png"
+            src="/first2iconn.png"
             alt=""
             className="w-[45vw] h-full object-contain top-1/2 left-1/2 -translate-x-1/2  -translate-y-1/2 mx-auto absolute  "
           />
