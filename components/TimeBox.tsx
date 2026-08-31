@@ -42,7 +42,7 @@ export function TimeBox() {
     return () => clearInterval(timer);
   }, []);
   return (
-    <motion.section {...anim} className=" w-full  my-5  text-center  text-vrayi">
+    <motion.section {...anim} className=" w-full mt-10  my-5  text-center  text-vrayi">
 
       <div className="">
         {timeLeft.finished ? (
