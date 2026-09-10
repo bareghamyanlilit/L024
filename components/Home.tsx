@@ -98,24 +98,24 @@ export function Home() {
 
           <motion.h2
             {...anim}
-            className="text-center   mb-30 w-full  text-3xl font-bold"
+            className="text-center text-[#fff8ee]   mb-30 w-full  text-3xl font-bold"
           >
             {names}
           </motion.h2>
 
         <div className=" relative w-full  text-2xl text-vrayi ">
-          <div className="  bg-guyn text-[#efe7dc] rotate-4 ">
+          <div className="  bg-[#efe7dc] text-guyn rotate-4 ">
 
             <div className="  whitespace-nowrap animate-marquee-2   -translate-x-full">
               {vazox1}
             </div>
           </div>
-          <div className="relative my-15">
+          <div className="relative text-[#fff8ee] my-15">
             <motion.h2 {...anim} className={` mt-10 text-4xl  `}>
               {day}
             </motion.h2>
           </div>
-          <div className=" bg-guyn text-[#efe7dc] rotate-4 ">
+          <div className=" bg-[#efe7dc] text-guyn rotate-4 ">
 
             <div className="  whitespace-nowrap animate-marquee-2   -translate-x-full">
               {vazox1}

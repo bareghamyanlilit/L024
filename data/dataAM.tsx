@@ -18,12 +18,14 @@ export const data = {
     {
       time: "14:00",
       title: "Պսակադրություն",
+      sub:"Գեղարդի վանք",
       loc:"/loc3.png",
       address: "",
     },
     {
       time: "17:30",
       title: "Հարսանյաց սրահ",
+      sub:"Նոր Դվին",
       loc:"/loc5.png",
       address: "",
     },

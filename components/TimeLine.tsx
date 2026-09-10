@@ -136,7 +136,7 @@ export default function Timeline() {
                     alt=""
                     width={200}
                     height={200}
-                    className={` ${ i==0 || i==1 ?"h-25" :i==3 ?"h-35" :  i==2 ?"h-45" : "h-30" }  w-max object-contain  `}
+                    className={` ${ i==0 || i==1 ?"h-35" :i==3 ?"w-70!" :  i==2 ?"h-45" : "" }  w-max object-contain  `}
                   />
                 <motion.h2
                   {...anim}
@@ -152,9 +152,15 @@ export default function Timeline() {
                   {el.title}
                 </motion.p>
                 
+                <motion.p
+                  {...anim}
+                  className="text-base  my-5"
+                >
+                  {el.sub}
+                </motion.p>
                 <motion.h3
                   {...anim}
-                  className={`flex gap-2 bg-[#fdf8ee]  mt-5 rounded-xl py-1 px-4 text-guyn items-center text-բասե ${i % 2 !== 0
+                  className={`flex gap-2 bg-[#fdf8ee] w-max  mx-auto mt-5 rounded-xl py-1 px-4 text-guyn items-center text-բասե ${i % 2 !== 0
                     ? "flex-row-reverse"
                     : ""
                     }`}
